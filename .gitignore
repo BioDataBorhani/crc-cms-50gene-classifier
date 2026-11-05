@@ -1,0 +1,21 @@
+# Inputs and outputs are not version-controlled: the inputs are several GB and
+# carry their own data use agreements, and the outputs are reproducible.
+Data/
+out/
+
+# Keep the manifest and the checksum baseline
+!data-raw/manifest.csv
+!data-raw/checksums.sha256
+
+# R
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+renv/library/
+renv/staging/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+title: A 50-gene classifier for colorectal cancer consensus molecular subtypes
+message: If you use this code, please cite both the software and the article.
+type: software
+authors:
+  - family-names: Borhani
+    given-names: Heshmat
+    affiliation: University of Nottingham
+abstract: >-
+  Analysis code for a 50-gene multinomial logistic classifier of colorectal
+  cancer consensus molecular subtypes: signature selection by Subtype Score,
+  model training and internal benchmarking, external validation across six
+  independent cohorts, WGCNA interpretation and survival analysis.
+keywords:
+  - colorectal cancer
+  - consensus molecular subtypes
+  - gene expression classifier
+  - multinomial logistic regression
+  - WGCNA
+license: MIT
+repository-code: https://github.com/BioDataBorhani/crc-cms-50gene-classifier
+version: 1.0.0
+date-released: "2026-11-05"
+references:
+  - type: article
+    title: >-
+      The consensus molecular subtypes of colorectal cancer
+    authors:
+      - family-names: Guinney
+        given-names: Justin
+    journal: Nature Medicine
+    year: 2015
+    volume: "21"
+    issue: "11"
+    start: "1350"
+    end: "1356"
+    doi: 10.1038/nm.3967
+    notes: >-
+      Source of the reference CMS labels used throughout (Synapse syn4978511).
