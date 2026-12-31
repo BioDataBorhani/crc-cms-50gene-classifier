@@ -1,5 +1,7 @@
 # A 50-gene classifier for colorectal cancer consensus molecular subtypes
 
+doi:10.5281/zenodo.25841147
+
 Analysis code for the CRC CMS subtyping manuscript: signature selection,
 multinomial logistic classification, internal benchmarking, external validation
 across six independent cohorts, WGCNA interpretation and survival analysis.
